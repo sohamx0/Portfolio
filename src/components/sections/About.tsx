@@ -28,9 +28,9 @@ export default function About() {
 
           <div className="space-y-6 text-lg md:text-xl text-gray-700 dark:text-gray-300 leading-relaxed">
             {[
-              "I'm a CSE(AI) student at VIT Pune building full-stack web apps with a focus on modern UI and practical ML integration.",
-              "I like turning ideas into scalable products, from clean frontends in Next.js to APIs and data workflows that power smart features.",
-              "I'm seeking internships or freelance work where I can contribute to shipping user-focused, ML-enabled products."
+                " I'm a CSE (AI) student at VIT Pune with an interest in building technology-driven solutions and developing practical skills.",
+                " I enjoy learning new technologies, working on projects, solving problems, and turning ideas into meaningful applications.",
+                " I'm looking for opportunities to learn, collaborate, gain hands-on experience, and contribute to projects that create real-world impact."
             ].map((text, i) => (
               <motion.p
                 key={i}
