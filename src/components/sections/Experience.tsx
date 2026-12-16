@@ -5,30 +5,30 @@ import { useInView } from '@/hooks/useInView';
 
 const experiences = [
   {
-    title: 'CSE(AI) Student',
+    title: 'CSE (AI) Undergraduate',
     company: 'VIT Pune',
     period: '2024 - Present',
     description:
-      'Pursuing Computer Science with specialization in Artificial Intelligence, focusing on modern web development and AI/ML technologies.',
+    'Studying Computer Science & Engineering (Artificial Intelligence) with a focus on software development, problem-solving, and understanding how modern systems operate.',
   },
   {
-    title: 'Building Projects',
-    company: 'Personal Projects',
-    period: '2025 - Present',
+    title: 'Cybersecurity & Systems Exploration',
+    company: 'Self-Directed Learning & Labs',
+    period: 'Ongoing',
     description:
-      'Building innovative web applications and AI-powered solutions, including crop health monitoring systems.',
+    'Exploring cybersecurity concepts and defensive tools through hands-on lab environments, building practical foundations in networking fundamentals, Linux systems, system security, Wazuh, and Suricata.',
   },
   {
-    title: 'Open Source Contributor',
-    company: 'GitHub',
+    title: 'Web & AI/ML Project Development',
+    company: 'Hands-On Technical Projects',
     period: '2025 - Present',
     description:
-      'Contributing to open source projects and sharing knowledge with the developer community.',
+    'Developing full-stack web and machine learning projects using React, Next.js, TypeScript, Python, and TensorFlow to solve practical problems.',
   },
 ];
 
 export default function Experience() {
-  const [ref, isInView] = useInView({ threshold: 0.2 });
+  const [ref, isInView] = useInView({ threshold: 0.1 });
 
   return (
     <section
@@ -43,7 +43,7 @@ export default function Experience() {
           transition={{ duration: 0.6 }}
           className="text-5xl md:text-6xl font-bold mb-16"
         >
-          Experience
+          Experience &amp; Learning
         </motion.h2>
 
         <div className="space-y-12 relative">
@@ -52,8 +52,8 @@ export default function Experience() {
               key={exp.title}
               initial={{ opacity: 0, x: -50 }}
               animate={isInView ? { opacity: 1, x: 0 } : {}}
-              transition={{ 
-                duration: 0.7, 
+              transition={{
+                duration: 0.7,
                 delay: index * 0.2,
                 ease: [0.6, 0.05, 0.01, 0.9]
               }}
@@ -63,8 +63,8 @@ export default function Experience() {
                 className="absolute left-[-9px] top-0 w-4 h-4 rounded-full bg-black dark:bg-white"
                 initial={{ scale: 0 }}
                 animate={isInView ? { scale: 1 } : {}}
-                transition={{ 
-                  duration: 0.5, 
+                transition={{
+                  duration: 0.5,
                   delay: index * 0.2 + 0.3,
                   type: 'spring',
                   stiffness: 200
@@ -72,13 +72,13 @@ export default function Experience() {
                 whileHover={{ scale: 1.5 }}
               />
 
-              <motion.div 
+              <motion.div
                 className="flex flex-col md:flex-row md:items-center md:justify-between mb-2"
                 initial={{ opacity: 0 }}
                 animate={isInView ? { opacity: 1 } : {}}
                 transition={{ delay: index * 0.2 + 0.2 }}
               >
-                <motion.h3 
+                <motion.h3
                   className="text-2xl font-semibold"
                   whileHover={{ x: 5 }}
                 >
@@ -89,7 +89,7 @@ export default function Experience() {
                 </span>
               </motion.div>
 
-              <motion.p 
+              <motion.p
                 className="text-lg font-medium text-gray-700 dark:text-gray-300 mb-3"
                 initial={{ opacity: 0 }}
                 animate={isInView ? { opacity: 1 } : {}}
@@ -98,7 +98,7 @@ export default function Experience() {
                 {exp.company}
               </motion.p>
 
-              <motion.p 
+              <motion.p
                 className="text-gray-600 dark:text-gray-400 leading-relaxed"
                 initial={{ opacity: 0, y: 10 }}
                 animate={isInView ? { opacity: 1, y: 0 } : {}}

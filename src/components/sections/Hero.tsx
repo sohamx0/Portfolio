@@ -55,7 +55,14 @@ export default function Hero() {
           variants={itemVariants}
           className="text-xl md:text-2xl text-gray-600 dark:text-gray-400 max-w-2xl leading-relaxed"
         >
-          A Computer Sciense Engineering(Artificial Intelligence) student at VIT Pune, crafting beautiful digital experiences with modern web technologies.
+          Computer Science &amp; Engineering (AI) student at VIT Pune, passionate about technology, problem-solving, and building practical solutions.
+        </motion.p>
+
+        <motion.p
+          variants={itemVariants}
+          className="mt-4 text-lg md:text-xl text-gray-500 dark:text-gray-400 max-w-2xl leading-relaxed"
+        >
+          Interested in understanding how systems work, how they can be improved, and how technology can be made more secure and reliable.
         </motion.p>
 
         <motion.div variants={itemVariants} className="mt-12 flex flex-wrap gap-4">

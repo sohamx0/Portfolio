@@ -4,14 +4,15 @@ import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import Navigation from "@/components/Navigation";
 
-const inter = Inter({ 
+const inter = Inter({
   subsets: ["latin"],
   variable: '--font-geist-sans',
 });
 
 export const metadata: Metadata = {
   title: "Soham Maid - Portfolio",
-  description: "CSE(AI) student at VIT Pune - Portfolio showcasing web development and AI projects",
+  description:
+    "CSE (AI) student at VIT Pune - Portfolio showcasing software development, AI/ML, and cybersecurity projects",
 };
 
 export default function RootLayout({
